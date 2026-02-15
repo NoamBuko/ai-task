@@ -1,0 +1,25 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# pytest
+.pytest_cache/
+
+# Screenshots (generated at runtime)
+screenshots/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
